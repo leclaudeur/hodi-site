@@ -16,7 +16,7 @@ RUN npm run build
 # ==========================================
 # Runtime stage: nginx serves the pages as plain files, and sends Hodi's sign-up routes on to Hodi.
 # ==========================================
-FROM nginx:1.31-alpine@sha256:fb4658584bd9a916ffb6f6e365f97c25cfdb2923801f551ea08356e695f14ff7
+FROM nginx:1.31-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
 
 # Links the image on GitHub's registry to this repository.
 LABEL org.opencontainers.image.source=https://github.com/leclaudeur/hodi-site
