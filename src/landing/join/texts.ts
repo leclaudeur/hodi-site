@@ -6,18 +6,8 @@ const FR = {
   steps: {
     open: [
       'Créer un compte',
-      'Commence avec ton e-mail : un code y arrive pour créer ton compte. Invité ? Le lien de ton e-mail t’attend.'
+      'Commence avec ton e-mail : un code y arrive, et son lien ouvre Hodi pour créer ton compte.'
     ],
-    code: [
-      'Ton code',
-      'On t’a envoyé un code à {email}. Il est valable 30 minutes : regarde aussi dans les indésirables.'
-    ],
-    account: [
-      'Ton compte',
-      'Tu te connecteras avec {email} et ce mot de passe.<br>Choisis-en un d’au moins 8 caractères.'
-    ],
-    name: ['Ton prénom', 'C’est le nom de ton profil dans Hodi. Tu pourras le changer ensuite.'],
-    done: ['Ton compte est prêt', 'Connecte-toi dans Hodi avec {email} et ton mot de passe.'],
     wait: ['Liste d’attente', 'Laisse un e-mail : on te prévient dès qu’une place se libère.'],
     invite: [
       'Sur invitation',
@@ -29,13 +19,9 @@ const FR = {
     ],
     expired: ['Invitation expirée', 'Le lien a plus de 7 jours ou a déjà servi. Demande une nouvelle invitation.']
   },
-  openApp: 'Ouvrir Hodi',
-  signIn: 'Se connecter',
+  code: ['Regarde tes e-mails', 'Code envoyé à {email}, valable 24 heures. Pense aussi aux indésirables.'],
   sent: ['Confirme l’adresse e-mail', 'Lien envoyé à {email}, valable 48 heures.'],
   confirmed: ['Adresse confirmée', 'Un e-mail arrive dès qu’une place se libère.'],
-  resent: 'Un nouveau code est parti.',
-  show: 'Afficher le mot de passe',
-  hide: 'Masquer le mot de passe',
   errors: {
     invalid_email: 'Cette adresse e-mail ne semble pas valide.',
     invalid_altcha: 'La vérification n’a pas abouti. Réessaie.',
@@ -47,31 +33,8 @@ const FR = {
     rate: 'Trop d’essais d’un coup. Réessaie dans une minute.',
     network: 'Le serveur ne répond pas. Réessaie dans un instant.',
     consent: 'Coche d’abord la case sur l’usage de l’e-mail.',
-    age: 'Coche d’abord la case sur ton âge.',
-    code_one: 'Ce code n’est pas le bon. Encore {n} essai.',
-    code_other: 'Ce code n’est pas le bon. Encore {n} essais.',
-    code_over: 'Ce code ne marche plus. Recommence avec ton e-mail pour en recevoir un nouveau.',
-    code_expired: 'Les 30 minutes du code sont passées. Recommence avec ton e-mail pour en recevoir un nouveau.',
-    weak_password: 'Le mot de passe doit faire au moins 8 caractères.',
-    name: 'Donne ton prénom.',
-    invalid_invite: 'Cette invitation ne marche plus. Demande-en une nouvelle.',
     confirm_expired: 'Ce lien de confirmation a expiré. Inscris-toi à nouveau.',
     failed: 'Le compte n’a pas pu être créé. Réessaie dans un instant.'
-  },
-  password: {
-    levels: ['Trop court', 'Faible', 'Moyen', 'Solide', 'Excellent'],
-    gauge: 'Sécurité du mot de passe',
-    minimum: '8 caractères minimum.',
-    missing_one: 'Encore {n} caractère.',
-    missing_other: 'Encore {n} caractères.',
-    another: 'Ajoute un mot pour atteindre {level}.',
-    tips: {
-      keyboard: 'Évite les suites du clavier (azerty, 1234).',
-      repeat: 'Évite les répétitions et les suites (aaa, abc).',
-      dates: 'Évite les dates et les années, faciles à deviner.',
-      common: 'Ce mot de passe est trop courant : choisis-en un autre.',
-      word: 'Un seul mot se devine vite : ajoutes-en d’autres.'
-    }
   }
 }
 
@@ -82,12 +45,8 @@ const EN: JoinTexts = {
   steps: {
     open: [
       'Create an account',
-      'Start with your e-mail: a code arrives there to create your account. Invited? The link in your e-mail is waiting.'
+      'Start with your e-mail: a code arrives there, and its link opens Hodi to create your account.'
     ],
-    code: ['Your code', 'We sent a code to {email}. It is valid for 30 minutes: check your spam folder too.'],
-    account: ['Your account', 'You will sign in with {email} and this password.<br>Pick one of at least 8 characters.'],
-    name: ['Your first name', 'It is your profile’s name in Hodi. You can change it later.'],
-    done: ['Your account is ready', 'Sign in to Hodi with {email} and your password.'],
     wait: ['Waiting list', 'Leave an e-mail: we’ll let you know as soon as a spot opens up.'],
     invite: [
       'Invitation only',
@@ -99,13 +58,9 @@ const EN: JoinTexts = {
     ],
     expired: ['Invitation expired', 'The link is over 7 days old or was already used. Ask for a new invitation.']
   },
-  openApp: 'Open Hodi',
-  signIn: 'Sign in',
+  code: ['Check your e-mail', 'Code sent to {email}, valid for 24 hours. Check your spam folder too.'],
   sent: ['Confirm the e-mail address', 'Link sent to {email}, valid for 48 hours.'],
   confirmed: ['Address confirmed', 'An e-mail comes as soon as a spot opens up.'],
-  resent: 'A new code is on its way.',
-  show: 'Show password',
-  hide: 'Hide password',
   errors: {
     invalid_email: 'This e-mail address doesn’t look right.',
     invalid_altcha: 'The check didn’t go through. Try again.',
@@ -117,31 +72,8 @@ const EN: JoinTexts = {
     rate: 'Too many tries at once. Try again in a minute.',
     network: 'The server isn’t answering. Try again in a moment.',
     consent: 'Tick the box about the e-mail first.',
-    age: 'Tick the box about your age first.',
-    code_one: 'This code isn’t the right one. {n} try left.',
-    code_other: 'This code isn’t the right one. {n} tries left.',
-    code_over: 'This code no longer works. Start again with your e-mail to get a new one.',
-    code_expired: 'The code’s 30 minutes are over. Start again with your e-mail to get a new one.',
-    weak_password: 'The password needs at least 8 characters.',
-    name: 'Give your first name.',
-    invalid_invite: 'This invitation no longer works. Ask for a new one.',
     confirm_expired: 'This confirmation link has expired. Sign up again.',
     failed: 'The account couldn’t be created. Try again in a moment.'
-  },
-  password: {
-    levels: ['Too short', 'Weak', 'Fair', 'Strong', 'Excellent'],
-    gauge: 'Password strength',
-    minimum: '8 characters minimum.',
-    missing_one: '{n} more character.',
-    missing_other: '{n} more characters.',
-    another: 'Add a word to reach {level}.',
-    tips: {
-      keyboard: 'Avoid keyboard runs (qwerty, 1234).',
-      repeat: 'Avoid repeats and runs (aaa, abc).',
-      dates: 'Avoid dates and years, easy to guess.',
-      common: 'This password is too common: pick another.',
-      word: 'A single word is easy to guess: add more.'
-    }
   }
 }
 

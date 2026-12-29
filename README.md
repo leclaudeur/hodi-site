@@ -22,7 +22,7 @@ The app itself lives at `app.get-hodi.com`.
 - ⚡ Fast - _every page is built ahead by [Astro](https://astro.build)_
 - 🌍 Two languages - _French and English_
 - 🎬 Real demos - _the app's own screens, recorded_
-- ✍️ Sign-up on the site - _the e-mail code, the password, the household_
+- ✍️ Sign-up from the site - _an e-mail, then Hodi's own join steps_
 - ⚖️ Legal pages - _legal notice, privacy and terms_
 
 ## Quick start
@@ -45,7 +45,7 @@ src/
   layouts/Page.astro  each page's <head>: title, description, links
   lib/render.ts       the landing's markup for one address
   landing/            the landing: markup, styles, English texts
-  landing/join/       the sign-up steps and the waiting list
+  landing/join/       the sign-up e-mail and the waiting list
   scripts/main.ts     the page's one script
 public/landing/       the demos: the app's screens and their files
 nginx/                the server's configuration
