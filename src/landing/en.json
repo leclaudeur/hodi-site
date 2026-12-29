@@ -116,7 +116,7 @@
     "Pas d'installation, pas de carte bancaire. Un e-mail, un mot de passe, et c'est parti.": "Nothing to install, no credit card. An e-mail, a password, and you’re in.",
     "Étape 1": "Step 1",
     "Crée un compte": "Create your account",
-    "Un e-mail et un mot de passe, à toi seul. Un code arrive par e-mail pour confirmer l'adresse.": "Your e-mail and password, yours alone. A code arrives by e-mail to confirm the address.",
+    "Ton e-mail, puis le code qui y arrive : son lien ouvre Hodi, où tu choisis ton mot de passe.": "Your e-mail, then the code that arrives there: its link opens Hodi, where you pick your password.",
     "Étape 2": "Step 2",
     "Choisis ton prénom": "Pick your first name",
     "C'est le nom de ton profil. Les thèmes, tu les choisis à la première visite.": "It is your profile’s name. You pick your topics on your first visit.",
@@ -201,19 +201,12 @@
     "Soutenir Hodi": "Support Hodi",
     "Se connecter": "Sign in",
     "Langue": "Language",
-    "Rejoindre · 1 / 4": "Join · 1 / 4",
     "Créer un compte": "Create an account",
-    "Commence avec ton e-mail : un code y arrive pour créer ton compte. Invité ? Le lien de ton e-mail t'attend.": "Start with your e-mail: a code arrives there to create your account. Invited? The link in your e-mail is waiting.",
+    "Commence avec ton e-mail : un code y arrive, et son lien ouvre Hodi pour créer ton compte.": "Start with your e-mail: a code arrives there, and its link opens Hodi to create your account.",
     "Cet e-mail sert seulement à me prévenir. | Confidentialité": [
       "This e-mail is only used to let me know.",
       "Privacy"
-    ],
-    "Continuer": "Continue",
-    "J'ai au moins 13 ans et j'accepte les | conditions d'utilisation": [
-      "I am at least 13 and I accept the",
-      "terms of use"
-    ],
-    "Renvoyer le code": "Send the code again"
+    ]
   },
   "attrs": {
     "Hodi, accueil": "Hodi, home",
@@ -235,10 +228,6 @@
     "Démo : les profils": "Demo: profiles",
     "Démo de Hodi sur ordinateur": "Hodi demo on a computer",
     "Démo de Hodi sur téléphone": "Hodi demo on a phone",
-    "Code reçu par e-mail": "Code from the e-mail",
-    "Sécurité du mot de passe": "Password strength",
-    "Afficher le mot de passe": "Show password",
-    "Ex. Léa": "E.g. Lea",
     "Prénom": "First name"
   },
   "script": {

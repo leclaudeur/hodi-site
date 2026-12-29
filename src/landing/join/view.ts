@@ -2,8 +2,11 @@ import type { Page } from '../page.ts'
 import { ICON_SVG } from '../texts.ts'
 import { type ErrorKey, type JoinTexts, textsOf } from './texts.ts'
 
-// Every state of « Rejoindre »: a step of « Créer un compte », the waiting list, or a server that takes nobody.
-export type JoinState = 'open' | 'code' | 'account' | 'name' | 'done' | 'wait' | 'invite' | 'closed' | 'expired'
+// Every state of « Rejoindre »: « Créer un compte », the waiting list, or a server that takes nobody.
+export type JoinState = 'open' | 'wait' | 'invite' | 'closed' | 'expired'
+
+// What worked: a code on its way to the address, the waiting list's link, or its address confirmed.
+export type NoticeKind = 'code' | 'sent' | 'confirmed'
 
 const escape = (text: string) =>
   text.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c] ?? c)
@@ -21,28 +24,26 @@ export const joinView = (page: Page) => {
   const t: JoinTexts = textsOf(page.lang)
   let email = ''
 
-  // The title, its line (the address in bold) and the step's place in the kicker.
-  const show = (state: JoinState, step = '') => {
+  // The title and its line, the address in bold.
+  const show = (state: JoinState) => {
     const [title = '', line = ''] = t.steps[state]
-    $('#join-kicker').textContent = step ? `${t.kicker} · ${step}` : t.kicker
     $('#join-title').innerHTML = `${escape(title)}<span class="dot" aria-hidden="true"></span>`
     $('#join-lead').innerHTML = escape(line)
       .replace(/&lt;br&gt;/g, '<br>')
       .replace('{email}', `<b class="em">${escape(email)}</b>`)
-    $('#join-open-app').textContent = state === 'done' ? t.openApp : t.signIn
     $('#join-notice').hidden = true
     $<HTMLElement>('#join-error').hidden = true
     body.dataset.signup = state
   }
 
-  // What worked on the waiting list: a notice in place of its form.
-  const notice = (kind: 'sent' | 'confirmed') => {
+  // What worked: a notice in place of the form.
+  const notice = (kind: NoticeKind) => {
     const [title = '', line = ''] = t[kind]
-    $('#join-notice-mark').innerHTML = ICON_SVG[kind === 'sent' ? 'mail-check' : 'circle-check'] ?? ''
+    $('#join-notice-mark').innerHTML = ICON_SVG[kind === 'confirmed' ? 'circle-check' : 'mail-check'] ?? ''
     $('#join-notice-t').textContent = title
     $('#join-notice-p').innerHTML = escape(line).replace('{email}', `<b>${escape(email)}</b>`)
     $('#join-notice').hidden = false
-    // The waiting list's title and line stay; its form and links go.
+    // The section's title and line stay; its form and links go.
     body.dataset.signup = 'notice'
   }
 
