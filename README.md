@@ -22,7 +22,7 @@ The app itself lives at `app.get-hodi.com`.
 - ⚡ Fast - _every page is built ahead by [Astro](https://astro.build)_
 - 🌍 Two languages - _French and English_
 - 🎬 Real demos - _the app's own screens, recorded_
-- ✍️ Sign-up on the site - _the e-mail code, the password, the household_
+- ✍️ Sign-up on the site - _the e-mail code, the password, the profile_
 - ⚖️ Legal pages - _legal notice, privacy and terms_
 
 ## Quick start
