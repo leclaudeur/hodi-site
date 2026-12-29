@@ -300,9 +300,9 @@
     ahead: '_ahead_14zxf_132',
     count: '_count_14zxf_113',
     dim: '_dim_14zxf_16',
-    neutral: '_button_jc9xd_3 _neutral_jc9xd_68',
-    primary: '_button_jc9xd_3 _primary_jc9xd_74',
-    round: '_button_11h7q_1 _default_11h7q_27 _size44_11h7q_46'
+    neutral: '_button_1sker_3 _neutral_1sker_73',
+    primary: '_button_1sker_3 _primary_1sker_79',
+    round: '_button_rwhyb_1 _default_rwhyb_27 _size44_rwhyb_51'
   }
   const PAD = 6
   // The demo's own words follow the language it was captured in.
@@ -541,7 +541,7 @@
       ahead.append(back)
     }
     // Round arrows keep the foot as small as the app's; the last one ends the tour.
-    const next = button(T.round.replace('_default_11h7q_27', '_primary_11h7q_69'), '', () => {
+    const next = button(T.round.replace('_default_rwhyb_27', '_primary_rwhyb_74'), '', () => {
       if (last) return finish()
       const go = at.until === 'press' && (at.press ? document.querySelector(`[data-go="${at.press}"]`) : target.closest('[data-go]'))
       if (!go) return goStep(tour.step + 1)

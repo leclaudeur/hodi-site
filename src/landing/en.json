@@ -62,9 +62,9 @@
       "Your way.",
       "Reorder or hide topics, and mute words."
     ],
-    "D'autres sources. | Il manque un site ? Colle son adresse, Hodi trouve son flux.": [
-      "Your sources.",
-      "A site is missing? Paste its address, Hodi finds its feed."
+    "Le catalogue. | Tu y choisis tes sites. Il en manque un ? Colle son lien, l'admin le valide.": [
+      "The catalogue.",
+      "Pick your sites there. One missing? Paste its link, the admin approves it."
     ],
     "Le lecteur": "The reader",
     "L'article, et rien autour": "The article, nothing else",
@@ -90,14 +90,14 @@
       "Teens too.",
       "Their profile has the sources their parents chose. They can ask for more."
     ],
-    "Chacun chez soi. | Sur un appareil partagé, chaque profil adulte demande son mot de passe.": [
+    "Chacun chez soi. | Avec le code parental, ton profil reste fermé aux plus jeunes du même appareil.": [
       "Each to their own.",
-      "On a shared device, every adult profile asks for its password."
+      "With the parental code, your profile stays closed to the kids on the same device."
     ],
     "Partages": "Shared",
     "Envoie un article à un proche": "Send an article to someone close",
-    "Un article à faire lire ? Envoie-le à un autre profil, avec un petit mot. Il arrive dans ses | Partages | avec une notification, et il te répond d'une réaction à la fin de l'article.": [
-      "An article someone should read? Send it to another profile, with a short note. It lands in their",
+    "Un article à faire lire ? Envoie-le à un proche, ou à un compte du serveur par son identifiant, avec un petit mot. Il arrive dans ses | Partages | avec une notification, et il te répond d'une réaction à la fin de l'article.": [
+      "An article someone should read? Send it to someone close, or to an account by its username, with a note. It lands in their",
       "Shared",
       "tab with a notification, and they reply with a reaction at the end."
     ],
